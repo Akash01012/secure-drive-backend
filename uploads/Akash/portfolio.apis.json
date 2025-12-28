@@ -1,0 +1,29 @@
+[{
+  "_id": {
+    "$oid": "69314a9b0dedc314e42bbfbe"
+  },
+  "name": "User Management API",
+  "description": "Complete CRUD API for user authentication and management",
+  "endpoint": "https://api.akash.dev/v1/users",
+  "methods": [
+    "GET",
+    "POST",
+    "PUT",
+    "DELETE"
+  ],
+  "githubUrl": "https://github.com/akash/user-api"
+},
+{
+  "_id": {
+    "$oid": "693168aa0dedc314e42bbfc3"
+  },
+  "name": "Payment Processing API",
+  "description": "Secure payment gateway integration with Stripe & PayPal support",
+  "endpoint": "https://api.akash.dev/v1/payments/process",
+  "methods": [
+    "POST",
+    "GET",
+    "DELETE"
+  ],
+  "githubUrl": "https://github.com/akash/payment-gateway-api"
+}]

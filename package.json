@@ -1,0 +1,27 @@
+{
+  "name": "secure-file-platform",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Secure, API-first file intelligence platform",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "cloudinary": "^2.8.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.0",
+    "express": "^4.19.0",
+    "express-rate-limit": "^7.0.0",
+    "helmet": "^7.0.0",
+    "mongoose": "^8.0.0",
+    "multer": "^2.0.2",
+    "streamifier": "^0.1.1",
+    "uuid": "^9.0.0"
+  }
+}
